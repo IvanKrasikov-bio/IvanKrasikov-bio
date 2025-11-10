@@ -1,16 +1,33 @@
-## Hi there 👋
+### Hi — I'm Ivan Krasikov 👋
 
-<!--
-**IvanKrasikov-bio/IvanKrasikov-bio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Biotechnology student @ Mendeleev University (Russia)**  
+early-career biotechnologist | interested in biomedical applications & computational biology
 
-Here are some ideas to get you started:
+**Interests:**
+- medical biotechnology
+- bioinformatics
+- molecular biology & drug development
+- molecular modeling
+- protein structure prediction
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Current Experience**
+- working part-time as a biotechnological production operator (GAPRIN)
+- studying biotechnology (Bachelor)
+
+**Learning goals 2025**
+- Python for bioinformatics
+- data analysis for biology (biostatistics)
+- command line tools (bash, conda)
+- molecular modeling tools (PyMOL, ChimeraX, AlphaFold)
+- international English communication in science
+
+**Long-term goal**
+work in biomedical R&D internationally
+
+---
+
+### Contact
+email: kingnet1390@gmail.com 
+location: Boston, MA, USA (direction of relocation)
+
+---
